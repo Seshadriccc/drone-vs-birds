@@ -1,0 +1,5 @@
+streamlit
+ultralytics
+opencv-python
+numpy
+lap>=0.5.12

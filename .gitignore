@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+INTERVIEW_PREP.md
+evaluation/obb_50ep/args.yaml
+train/
+valid/
+test/
+evaluation/
+
+# Generated video and processed outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
