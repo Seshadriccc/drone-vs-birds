@@ -5,6 +5,8 @@ __pycache__/
 .mypy_cache/
 .ipynb_checkpoints/
 INTERVIEW_PREP.md
+README.dataset.txt
+README.roboflow.txt
 evaluation/obb_50ep/args.yaml
 train/
 valid/
